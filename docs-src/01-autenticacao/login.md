@@ -44,6 +44,3 @@ Garantir que apenas usuários autorizados acessem o sistema, por meio de autenti
 - Cookie auth_token HMAC-SHA256, httpOnly, sameSite=lax, 30 min deslizante, secure em produção.
 - Sem sessão em página protegida → redirect /login; API → 401 JSON.
 
----
-
-[← Visão geral](../00-visao-geral.md) · [02 Fila de Processamento →](../02-fila/fila-de-processamento.md)

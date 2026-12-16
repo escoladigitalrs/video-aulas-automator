@@ -42,6 +42,3 @@ Padronizar a criação e a manutenção de contas pelo administrador, com valida
 - Confirmação precisa coincidir com a senha.
 - Email único no banco; erros do servidor aparecem no banner do modal.
 
----
-
-[← 04 Gerenciar Usuários](./gerenciar-usuarios.md) · [04.2 Configurações do Usuário (Multiconta) →](./configuracoes-usuario.md)

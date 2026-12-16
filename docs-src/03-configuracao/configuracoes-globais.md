@@ -48,6 +48,3 @@ Centralizar parâmetros e credenciais do sistema em um único painel administrat
 - Escopo global: credencial do Drive, login, Gmail, Vimeo e SESSION_SECRET.
 - QUEUE_MAX_CONCURRENT é editável (inteiro 1–10) e vale no próximo ciclo do worker, sem reiniciar.
 
----
-
-[← 02.3 Reprocessar Vídeo](../02-fila/reprocessar-video.md) · [03.1 Editar Chave de Configuração →](./editar-chave-configuracao.md)

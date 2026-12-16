@@ -44,6 +44,3 @@ Configurar individualmente as integrações de cada usuário (Drive, Vimeo e des
 - Code Único do Vimeo não muda após criado; ID Vimeo só aceita números e é único global.
 - Destinatário: email válido, nome opcional, toggle Ativo/Inativo e exclusão com confirmação.
 
----
-
-[← 04.1 Registrar / Editar Usuário](./registrar-editar-usuario.md) · [05 Papéis e Permissões →](../05-rbac/papeis-e-permissoes.md)

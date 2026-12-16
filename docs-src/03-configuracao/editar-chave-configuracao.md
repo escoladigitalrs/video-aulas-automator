@@ -39,6 +39,3 @@ Permitir a atualização controlada de parâmetros e segredos por administradore
 - Valores são gravados em app_config com AES-256-GCM; auditados por updatedBy.
 - Esc, ×, Cancelar ou overlay fecham sem salvar.
 
----
-
-[← 03 Configurações Globais](./configuracoes-globais.md) · [04 Gerenciar Usuários →](../04-administracao/gerenciar-usuarios.md)

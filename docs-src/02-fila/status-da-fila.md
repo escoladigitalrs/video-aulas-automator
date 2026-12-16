@@ -42,6 +42,3 @@ Oferecer uma visão executiva instantânea da fila — origem, etapas e totais �
 - Pipeline exibido: download turbo multi-thread (8 conexões, chunks 10 MB), TUS Vimeo e transcode.
 - Fecha por botão × ou clique no overlay.
 
----
-
-[← 02 Fila de Processamento](./fila-de-processamento.md) · [02.2 Detalhes do Vídeo →](./detalhes-do-video.md)

@@ -52,6 +52,3 @@ Dar à gestão e à operação visibilidade e controle sobre a transferência au
 - Progresso em tempo real via SSE; pesquisa é client-side e ordenação é por Upload # decrescente.
 - Isolamento multiconta: consultas filtram pelo dono; videos.view_all/admin libera ver todos.
 
----
-
-[← 01 Login](../01-autenticacao/login.md) · [02.1 Status da Fila →](./status-da-fila.md)

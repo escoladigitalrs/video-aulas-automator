@@ -40,6 +40,3 @@ Criar perfis de acesso sob medida para cada função da organização, com regra
 - Código duplicado → 409; nome duplicado → 400; permissão fora do catálogo → 400.
 - Permissões são revalidadas a cada requisição por sessionUser/hasPerm.
 
----
-
-[← 05 Papéis e Permissões](./papeis-e-permissoes.md) · [Voltar ao índice](../index.md)

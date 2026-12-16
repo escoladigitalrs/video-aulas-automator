@@ -39,6 +39,3 @@ Assegurar que uma nova tentativa de transferência só ocorra após confirmaçã
 - Reprocessar manual é sempre permitido; o limite de 2 tentativas vale apenas para auto-retry.
 - Ação não pode ser desfeita; confirmação usa role=alertdialog com foco no botão principal.
 
----
-
-[← 02.2 Detalhes do Vídeo](./detalhes-do-video.md) · [03 Configurações Globais →](../03-configuracao/configuracoes-globais.md)

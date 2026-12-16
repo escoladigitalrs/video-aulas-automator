@@ -42,6 +42,3 @@ Permitir auditoria e acompanhamento de um vídeo específico, com histórico de 
 - Em andamento mostra barra ao vivo e Tempo Total; COMPLETED mostra Transcode OK e link Vimeo.
 - Acessibilidade: role=dialog, aria-modal, focus-trap, fechar por Esc/botão/overlay.
 
----
-
-[← 02.1 Status da Fila](./status-da-fila.md) · [02.3 Reprocessar Vídeo →](./reprocessar-video.md)

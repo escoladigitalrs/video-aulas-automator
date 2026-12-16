@@ -46,6 +46,3 @@ Aplicar o princípio do menor privilégio, permitindo que a gestão defina exata
 - Papel system não pode ser excluído; papel em uso por usuários bloqueia exclusão (400).
 - Código segue /^[a-z0-9-]{3,30}$/ e é normalizado em lowercase; nome é único (2–50).
 
----
-
-[← 04.2 Configurações do Usuário (Multiconta)](../04-administracao/configuracoes-usuario.md) · [05.1 Novo Papel →](./novo-papel.md)

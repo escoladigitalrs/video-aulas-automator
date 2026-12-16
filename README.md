@@ -39,7 +39,7 @@ Regras do padrão:
 - **Menu igual à numeração**: cada página registrada em `nav` com o enumerador no título.
 - **Cada página de tela** segue as seções: título numerado, objetivo, fluxo, print anotado com pontos importantes numerados, rotas/API, regras de negócio e navegação anterior/próxima.
 - **Nome do print** igual ao identificador da tela (`assets/screens/<id>.png`), referenciado com caminho relativo.
-- **Navegação entre páginas** no rodapé: `[← anterior](...) · [próxima →](...)`.
+- **Navegação entre páginas**: gerada automaticamente pelos botões Previous/Next do tema a partir do `nav`; não duplicar links manuais no rodapé.
 
 ### Modelo de página
 
@@ -72,9 +72,6 @@ Regras do padrão:
 
 - ...
 
----
-
-[← anterior](../...) · [próxima →](../...)
 ```
 
 ## Configuração do MkDocs

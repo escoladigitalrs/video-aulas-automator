@@ -48,6 +48,3 @@ Dar aos administradores governança sobre contas e acessos, mantendo papéis, da
 - Sem users.manage a tela fica somente leitura (sem botões de ação).
 - Cada usuário tem isolamento por dono em vídeos, chaves, pastas Vimeo e destinatários.
 
----
-
-[← 03.1 Editar Chave de Configuração](../03-configuracao/editar-chave-configuracao.md) · [04.1 Registrar / Editar Usuário →](./registrar-editar-usuario.md)
