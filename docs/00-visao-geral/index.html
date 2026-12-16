@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://escoladigitalrs.github.io/video-aulas-automator/docs/00-visao-geral/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>00 · Visão geral - Video Aulas Automator — Telas e Regras de Negócio</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link href="../stylesheets/extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "00 \u00b7 Vis\u00e3o geral";
+        var mkdocs_page_input_path = "00-visao-geral.md";
+        var mkdocs_page_url = "/video-aulas-automator/docs/00-visao-geral/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]--> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Video Aulas Automator — Telas e Regras de Negócio
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Início</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">00 · Visão geral</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#objetivo-do-sistema">Objetivo do sistema</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#fluxo-principal">Fluxo principal</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#estados-da-fila">Estados da fila</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#mapa-de-telas">Mapa de telas</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#hierarquia-da-documentacao">Hierarquia da documentação</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">01 · Autenticação</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../01-autenticacao/login/">01 · Login</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">02 · Fila de processamento</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../02-fila/fila-de-processamento/">02 · Fila de Processamento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../02-fila/status-da-fila/">02.1 · Status da Fila</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../02-fila/detalhes-do-video/">02.2 · Detalhes do Vídeo</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../02-fila/reprocessar-video/">02.3 · Reprocessar Vídeo</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">03 · Configuração</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../03-configuracao/configuracoes-globais/">03 · Configurações Globais</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../03-configuracao/editar-chave-configuracao/">03.1 · Editar Chave de Configuração</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">04 · Administração</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../04-administracao/gerenciar-usuarios/">04 · Gerenciar Usuários</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../04-administracao/registrar-editar-usuario/">04.1 · Registrar / Editar Usuário</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../04-administracao/configuracoes-usuario/">04.2 · Configurações do Usuário (Multiconta)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">05 · RBAC e Papéis</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../05-rbac/papeis-e-permissoes/">05 · Papéis e Permissões</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../05-rbac/novo-papel/">05.1 · Novo Papel</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Video Aulas Automator — Telas e Regras de Negócio</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">00 · Visão geral</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="00-visao-geral-do-sistema">00 — Visão geral do sistema<a class="headerlink" href="#00-visao-geral-do-sistema" title="Permanent link">&para;</a></h1>
+<p><a href="../">← Voltar ao índice</a></p>
+<h2 id="objetivo-do-sistema">Objetivo do sistema<a class="headerlink" href="#objetivo-do-sistema" title="Permanent link">&para;</a></h2>
+<p>Automatizar com segurança a transferência das videoaulas dos professores da Pós-Graduação e do Técnico, do Google Drive para o Vimeo, oferecendo à gestão de TI visibilidade operacional, controle de acesso por perfil e rastreabilidade de ponta a ponta.</p>
+<h2 id="fluxo-principal">Fluxo principal<a class="headerlink" href="#fluxo-principal" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>Google Drive</strong> — origem das videoaulas por usuário.</li>
+<li><strong>Fila</strong> — organiza e acompanha cada vídeo.</li>
+<li><strong>Vimeo</strong> — destino final após upload e processamento.</li>
+<li><strong>Conclusão</strong> — link disponível e notificação enviada.</li>
+</ol>
+<h2 id="estados-da-fila">Estados da fila<a class="headerlink" href="#estados-da-fila" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Estado</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PENDING</code></td>
+<td>Aguardando processamento</td>
+</tr>
+<tr>
+<td><code>DOWNLOADING</code></td>
+<td>Download do arquivo do Google Drive</td>
+</tr>
+<tr>
+<td><code>PAUSED</code></td>
+<td>Fila pausada pelo administrador</td>
+</tr>
+<tr>
+<td><code>UPLOADING</code></td>
+<td>Envio do arquivo ao Vimeo</td>
+</tr>
+<tr>
+<td><code>TRANSCODING</code></td>
+<td>Processamento no Vimeo</td>
+</tr>
+<tr>
+<td><code>COMPLETED</code></td>
+<td>Link disponível e notificação enviada</td>
+</tr>
+<tr>
+<td><code>FAILED</code></td>
+<td>Falha com nova tentativa automática (até 2)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="mapa-de-telas">Mapa de telas<a class="headerlink" href="#mapa-de-telas" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Tela</th>
+<th>Rota</th>
+<th>Objetivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td><a href="../01-autenticacao/login/">Login</a></td>
+<td><code>/login</code></td>
+<td>Garantir que apenas usuários autorizados acessem o sistema, por meio de autenticação individual (email/senha ou Google), com sessão segura e expiração automática.</td>
+</tr>
+<tr>
+<td>02</td>
+<td><a href="../02-fila/fila-de-processamento/">Fila de Processamento</a></td>
+<td><code>/</code></td>
+<td>Dar à gestão e à operação visibilidade e controle sobre a transferência automática das videoaulas dos professores da Pós-Graduação e do Técnico, do Google Drive para o Vimeo, monitorando cada vídeo em tempo real e isolando os dados por usuário.</td>
+</tr>
+<tr>
+<td>02.1</td>
+<td><a href="../02-fila/status-da-fila/">Status da Fila</a></td>
+<td><code>/ (modal)</code></td>
+<td>Oferecer uma visão executiva instantânea da fila — origem, etapas e totais — para acompanhar a operação sem abrir cada vídeo.</td>
+</tr>
+<tr>
+<td>02.2</td>
+<td><a href="../02-fila/detalhes-do-video/">Detalhes do Vídeo</a></td>
+<td><code>/ (modal)</code></td>
+<td>Permitir auditoria e acompanhamento de um vídeo específico, com histórico de etapas, tempos, erros e links de destino para suporte e prestação de contas.</td>
+</tr>
+<tr>
+<td>02.3</td>
+<td><a href="../02-fila/reprocessar-video/">Reprocessar Vídeo</a></td>
+<td><code>/ (modal)</code></td>
+<td>Assegurar que uma nova tentativa de transferência só ocorra após confirmação consciente, evitando reprocessamentos acidentais e custos desnecessários.</td>
+</tr>
+<tr>
+<td>03</td>
+<td><a href="../03-configuracao/configuracoes-globais/">Configurações Globais</a></td>
+<td><code>/config</code></td>
+<td>Centralizar parâmetros e credenciais do sistema em um único painel administrativo, com segregação de acesso e segredos criptografados, sem exigir alterações em servidor ou código.</td>
+</tr>
+<tr>
+<td>03.1</td>
+<td><a href="../03-configuracao/editar-chave-configuracao/">Editar Chave de Configuração</a></td>
+<td><code>/config (modal)</code></td>
+<td>Permitir a atualização controlada de parâmetros e segredos por administradores, com validação, criptografia e registro de auditoria.</td>
+</tr>
+<tr>
+<td>04</td>
+<td><a href="../04-administracao/gerenciar-usuarios/">Gerenciar Usuários</a></td>
+<td><code>/admin/users</code></td>
+<td>Dar aos administradores governança sobre contas e acessos, mantendo papéis, dados cadastrais e configurações individuais sob controle e preservando a rastreabilidade das ações.</td>
+</tr>
+<tr>
+<td>04.1</td>
+<td><a href="../04-administracao/registrar-editar-usuario/">Registrar / Editar Usuário</a></td>
+<td><code>/admin/users (modal)</code></td>
+<td>Padronizar a criação e a manutenção de contas pelo administrador, com validação de dados e senha, sem interromper a sessão de quem está cadastrando.</td>
+</tr>
+<tr>
+<td>04.2</td>
+<td><a href="../04-administracao/configuracoes-usuario/">Configurações do Usuário (Multiconta)</a></td>
+<td><code>/admin/users (modal)</code></td>
+<td>Configurar individualmente as integrações de cada usuário (Drive, Vimeo e destinatários de email), garantindo segregação de dados e responsabilidades entre áreas.</td>
+</tr>
+<tr>
+<td>05</td>
+<td><a href="../05-rbac/papeis-e-permissoes/">Papéis e Permissões</a></td>
+<td><code>/admin/roles</code></td>
+<td>Aplicar o princípio do menor privilégio, permitindo que a gestão defina exatamente o que cada perfil pode fazer e mantenha o controle efetivo sem exigir novo login.</td>
+</tr>
+<tr>
+<td>05.1</td>
+<td><a href="../05-rbac/novo-papel/">Novo Papel</a></td>
+<td><code>/admin/roles (modal)</code></td>
+<td>Criar perfis de acesso sob medida para cada função da organização, com regras validadas e efeito imediato nas permissões dos usuários.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="hierarquia-da-documentacao">Hierarquia da documentação<a class="headerlink" href="#hierarquia-da-documentacao" title="Permanent link">&para;</a></h2>
+<pre><code class="language-text">00 · Visão geral                        00-visao-geral.md
+01 · Autenticação/
+  └── 01 · Login                        01-autenticacao/login.md
+02 · Fila de processamento/
+  ├── 02 · Fila de Processamento        02-fila/fila-de-processamento.md
+  ├── 02.1 · Status da Fila             02-fila/status-da-fila.md
+  ├── 02.2 · Detalhes do Vídeo          02-fila/detalhes-do-video.md
+  └── 02.3 · Reprocessar Vídeo          02-fila/reprocessar-video.md
+03 · Configuração/
+  ├── 03 · Configurações Globais        03-configuracao/configuracoes-globais.md
+  └── 03.1 · Editar Chave de Configuração 03-configuracao/editar-chave-configuracao.md
+04 · Administração/
+  ├── 04 · Gerenciar Usuários           04-administracao/gerenciar-usuarios.md
+  ├── 04.1 · Registrar / Editar Usuário 04-administracao/registrar-editar-usuario.md
+  └── 04.2 · Configurações do Usuário   04-administracao/configuracoes-usuario.md
+05 · RBAC/
+  ├── 05 · Papéis e Permissões          05-rbac/papeis-e-permissoes.md
+  └── 05.1 · Novo Papel                 05-rbac/novo-papel.md
+</code></pre>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href=".." class="btn btn-neutral float-left" title="Início"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../01-autenticacao/login/" class="btn btn-neutral float-right" title="01 · Login">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href=".." style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../01-autenticacao/login/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

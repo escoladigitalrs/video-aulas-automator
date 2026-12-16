@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://escoladigitalrs.github.io/video-aulas-automator/docs/03-configuracao/configuracoes-globais/" />
+      <link rel="shortcut icon" href="../../img/favicon.ico" />
+    <title>03 · Configurações Globais - Video Aulas Automator — Telas e Regras de Negócio</title>
+    <link rel="stylesheet" href="../../css/theme.css" />
+    <link rel="stylesheet" href="../../css/theme_extra.css" />
+        <link href="../../stylesheets/extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "03 \u00b7 Configura\u00e7\u00f5es Globais";
+        var mkdocs_page_input_path = "03-configuracao/configuracoes-globais.md";
+        var mkdocs_page_url = "/video-aulas-automator/docs/03-configuracao/configuracoes-globais/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../js/html5shiv.min.js"></script>
+    <![endif]--> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../.." class="icon icon-home"> Video Aulas Automator — Telas e Regras de Negócio
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../..">Início</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../00-visao-geral/">00 · Visão geral</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">01 · Autenticação</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../01-autenticacao/login/">01 · Login</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">02 · Fila de processamento</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../02-fila/fila-de-processamento/">02 · Fila de Processamento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../02-fila/status-da-fila/">02.1 · Status da Fila</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../02-fila/detalhes-do-video/">02.2 · Detalhes do Vídeo</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../02-fila/reprocessar-video/">02.3 · Reprocessar Vídeo</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">03 · Configuração</span></p>
+              <ul class="current">
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">03 · Configurações Globais</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#objetivo">Objetivo</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#fluxo-da-tela">Fluxo da tela</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#print-anotado">Print anotado</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#pontos-importantes">Pontos importantes</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#rotas-e-api">Rotas e API</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#regras-de-negocio">Regras de negócio</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../editar-chave-configuracao/">03.1 · Editar Chave de Configuração</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">04 · Administração</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../04-administracao/gerenciar-usuarios/">04 · Gerenciar Usuários</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../04-administracao/registrar-editar-usuario/">04.1 · Registrar / Editar Usuário</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../04-administracao/configuracoes-usuario/">04.2 · Configurações do Usuário (Multiconta)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">05 · RBAC e Papéis</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../05-rbac/papeis-e-permissoes/">05 · Papéis e Permissões</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../05-rbac/novo-papel/">05.1 · Novo Papel</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../..">Video Aulas Automator — Telas e Regras de Negócio</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../.." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">03 · Configuração</li>
+      <li class="breadcrumb-item active">03 · Configurações Globais</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="03-configuracoes-globais">03 — Configurações Globais<a class="headerlink" href="#03-configuracoes-globais" title="Permanent link">&para;</a></h1>
+<p><a href="../../">← Voltar ao índice</a> · <a href="../../00-visao-geral/">Visão geral</a></p>
+<p><strong>Categoria:</strong> Configuração · Página admin<br />
+<strong>Rota:</strong> <code>/config</code><br />
+<strong>Perfis/permissões:</strong> <code>config.view</code>, <code>config.manage</code></p>
+<h2 id="objetivo">Objetivo<a class="headerlink" href="#objetivo" title="Permanent link">&para;</a></h2>
+<p>Centralizar parâmetros e credenciais do sistema em um único painel administrativo, com segregação de acesso e segredos criptografados, sem exigir alterações em servidor ou código.</p>
+<h2 id="fluxo-da-tela">Fluxo da tela<a class="headerlink" href="#fluxo-da-tela" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Administrador acessa Configurações</li>
+<li>Visualiza parâmetros por área</li>
+<li>Revela valores sensíveis sob demanda</li>
+<li>Salva alterações criptografadas ou restaura padrão</li>
+</ol>
+<h2 id="print-anotado">Print anotado<a class="headerlink" href="#print-anotado" title="Permanent link">&para;</a></h2>
+<p><img alt="Tela Configurações Globais com pontos importantes numerados" src="../../assets/screens/config.png" /></p>
+<h3 id="pontos-importantes">Pontos importantes<a class="headerlink" href="#pontos-importantes" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Configurações globais</strong> — Página /config mostra apenas o que é global: Vimeo, Login/OAuth, Drive (credencial), Sistema e Email.</li>
+<li><strong>Cards por grupo + contador</strong> — Cada seção exibe X/Y configuradas; segredos nunca voltam do servidor.</li>
+<li><strong>Linha de chave</strong> — Label, key técnica, ícone de ajuda com hint, status OK/— e valor mascarado (••••••).</li>
+<li><strong>Ações por chave</strong> — Ver valor sob demanda (GET /config/keys/:key/value), editar em modal (POST /config/keys) e excluir do banco (volta ao .env).</li>
+<li><strong>Parâmetro do sistema editável</strong> — QUEUE_MAX_CONCURRENT aceita inteiro 1–10 e vale no próximo ciclo do worker, sem reiniciar.</li>
+<li><strong>Gmail / notificações</strong> — Mostra status da conexão Gmail e botão Conectar/Reconectar (OAuth, somente config.manage).</li>
+<li><strong>RBAC</strong> — config.view lê; config.manage edita. Sem permissão, o painel mostra “Sem permissão”; API responde 403.</li>
+</ol>
+<h2 id="rotas-e-api">Rotas e API<a class="headerlink" href="#rotas-e-api" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Endpoint</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/config/keys</code></td>
+<td>lista chaves, grupo, escopo e status configurado</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/config/keys/{key}/value</code></td>
+<td>config.manage: revela valor sob demanda</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/config/keys</code></td>
+<td>config.manage: salva valores (AES-256-GCM)</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/config/gmail/status</code></td>
+<td>config.view: status da conexão Gmail</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/config/gmail/auth \| /callback</code></td>
+<td>config.manage: conecta Gmail OAuth</td>
+</tr>
+</tbody>
+</table>
+<h2 id="regras-de-negocio">Regras de negócio<a class="headerlink" href="#regras-de-negocio" title="Permanent link">&para;</a></h2>
+<ul>
+<li>RBAC: config.view lê; config.manage edita/salva/exclui. Sem config.view exibe “Sem permissão”; API responde 403.</li>
+<li>Segredos nunca retornam na listagem; banco tem prioridade e o .env é fallback. Excluir do banco volta ao .env.</li>
+<li>Escopo global: credencial do Drive, login, Gmail, Vimeo e SESSION_SECRET.</li>
+<li>QUEUE_MAX_CONCURRENT é editável (inteiro 1–10) e vale no próximo ciclo do worker, sem reiniciar.</li>
+</ul>
+<hr />
+<p><a href="../../02-fila/reprocessar-video/">← 02.3 Reprocessar Vídeo</a> · <a href="../editar-chave-configuracao/">03.1 Editar Chave de Configuração →</a></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../../02-fila/reprocessar-video/" class="btn btn-neutral float-left" title="02.3 · Reprocessar Vídeo"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../editar-chave-configuracao/" class="btn btn-neutral float-right" title="03.1 · Editar Chave de Configuração">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../../02-fila/reprocessar-video/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../editar-chave-configuracao/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../..";</script>
+    <script src="../../js/theme_extra.js"></script>
+    <script src="../../js/theme.js"></script>
+      <script src="../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

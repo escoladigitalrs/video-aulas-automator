@@ -1,8 +1,8 @@
 site_name: Video Aulas Automator — Telas e Regras de Negócio
-site_url: https://escoladigitalrs.github.io/video-aulas-automator/
+site_url: https://escoladigitalrs.github.io/video-aulas-automator/docs/
 site_description: Documentação de telas, fluxos, permissões e regras de negócio para gestão de TI.
-docs_dir: docs
-site_dir: site
+docs_dir: docs-src
+site_dir: docs
 theme:
   name: readthedocs
   highlightjs: false
