@@ -1,0 +1,78 @@
+.wy-nav-content {
+  max-width: none;
+  width: 100%;
+  padding: 1.618em 2.5em;
+}
+
+.wy-nav-content .rst-content {
+  max-width: none;
+}
+
+@media screen and (min-width: 1100px) {
+  .rst-content table.docutils,
+  .rst-content table.field-list {
+    width: 100%;
+  }
+}
+
+.rst-content img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #d7deea;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(29, 78, 216, 0.08);
+}
+
+/* Tabelas responsivas: quebram linha em vez de gerar rolagem horizontal */
+.wy-table-responsive {
+  overflow-x: visible;
+  margin-bottom: 1.2em;
+}
+
+.wy-table-responsive table,
+.rst-content table.docutils {
+  width: 100%;
+  max-width: 100%;
+  table-layout: auto;
+}
+
+.wy-table-responsive table td,
+.wy-table-responsive table th,
+.rst-content table.docutils td,
+.rst-content table.docutils th {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  vertical-align: top;
+}
+
+.wy-table-responsive table td code,
+.wy-table-responsive table th code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Enumeradores e rotas não quebram linha nas tabelas */
+.wy-table-responsive table td:first-child,
+.wy-table-responsive table th:first-child {
+  white-space: nowrap;
+}
+
+.wy-table-responsive table td:first-child code,
+.wy-table-responsive table th:first-child code {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.wy-table-responsive table:has(th:nth-child(4)) td:nth-child(3),
+.wy-table-responsive table:has(th:nth-child(4)) th:nth-child(3),
+.wy-table-responsive table:has(th:nth-child(4)) td:nth-child(3) code,
+.wy-table-responsive table:has(th:nth-child(4)) th:nth-child(3) code,
+.wy-table-responsive table:has(th:nth-child(3)) td:nth-child(2) code,
+.wy-table-responsive table:has(th:nth-child(3)) th:nth-child(2) {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}

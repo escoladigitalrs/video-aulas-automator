@@ -1,0 +1,34 @@
+site_name: Video Aulas Automator — Telas e Regras de Negócio
+site_url: https://escoladigitalrs.github.io/video-aulas-automator/
+site_description: Documentação de telas, fluxos, permissões e regras de negócio para gestão de TI.
+docs_dir: docs
+site_dir: site
+theme:
+  name: readthedocs
+  highlightjs: false
+extra_css:
+  - stylesheets/extra.css
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+nav:
+  - Início: index.md
+  - 00 · Visão geral: 00-visao-geral.md
+  - 01 · Autenticação:
+      - 01 · Login: 01-autenticacao/login.md
+  - 02 · Fila de processamento:
+      - 02 · Fila de Processamento: 02-fila/fila-de-processamento.md
+      - 02.1 · Status da Fila: 02-fila/status-da-fila.md
+      - 02.2 · Detalhes do Vídeo: 02-fila/detalhes-do-video.md
+      - 02.3 · Reprocessar Vídeo: 02-fila/reprocessar-video.md
+  - 03 · Configuração:
+      - 03 · Configurações Globais: 03-configuracao/configuracoes-globais.md
+      - 03.1 · Editar Chave de Configuração: 03-configuracao/editar-chave-configuracao.md
+  - 04 · Administração:
+      - 04 · Gerenciar Usuários: 04-administracao/gerenciar-usuarios.md
+      - 04.1 · Registrar / Editar Usuário: 04-administracao/registrar-editar-usuario.md
+      - 04.2 · Configurações do Usuário (Multiconta): 04-administracao/configuracoes-usuario.md
+  - 05 · RBAC e Papéis:
+      - 05 · Papéis e Permissões: 05-rbac/papeis-e-permissoes.md
+      - 05.1 · Novo Papel: 05-rbac/novo-papel.md
