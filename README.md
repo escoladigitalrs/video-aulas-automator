@@ -15,6 +15,80 @@ index.html       # redireciona a raiz do Pages para /docs/
 
 O GitHub Pages publica a branch `main`, pasta raiz (`/`). A URL raiz redireciona para `/docs/`.
 
+## Padrão de organização
+
+O MkDocs gera o site a partir da estrutura de pastas e do `nav` do `mkdocs.yml`:
+
+```text
+docs-src/
+├── index.md                    # página inicial (Início)
+├── 00-visao-geral.md           # visão geral do sistema
+├── 01-autenticacao/
+│   └── login.md
+├── 02-fila/
+│   ├── fila-de-processamento.md
+│   └── status-da-fila.md
+├── assets/screens/              # prints anotados usados nas páginas
+└── stylesheets/extra.css        # ajustes visuais do tema
+```
+
+Regras do padrão:
+
+- **Numeração hierárquica**: domínio com `00`, `01`, `02`…; subitens com `X.1`, `X.2`… (mesmo número no arquivo, no título da página, no `nav` e na tabela de visão geral).
+- **Arquivos em kebab-case** (`.md`, pastas e imagens).
+- **Menu igual à numeração**: cada página registrada em `nav` com o enumerador no título.
+- **Cada página de tela** segue as seções: título numerado, objetivo, fluxo, print anotado com pontos importantes numerados, rotas/API, regras de negócio e navegação anterior/próxima.
+- **Nome do print** igual ao identificador da tela (`assets/screens/<id>.png`), referenciado com caminho relativo.
+- **Navegação entre páginas** no rodapé: `[← anterior](...) · [próxima →](...)`.
+
+### Modelo de página
+
+```markdown
+# 02.1 — Título da Tela
+
+## Objetivo
+
+...
+
+## Fluxo
+
+1. ...
+
+## Print anotado
+
+![Tela ...](../assets/screens/<id>.png)
+
+### Pontos importantes
+
+1. **Elemento** — descrição.
+
+## Rotas e API
+
+| Método | Rota | Permissão |
+| --- | --- | --- |
+| GET | `/rota` | `permissao` |
+
+## Regras de negócio
+
+- ...
+
+---
+
+[← anterior](../...) · [próxima →](../...)
+```
+
+## Configuração do MkDocs
+
+O `mkdocs.yml` define:
+
+- `docs_dir: docs-src` — fontes `.md`, imagens e CSS
+- `site_dir: docs` — saída HTML gerada (publicada pelo GitHub Pages em `/docs/`)
+- `site_url` — URL pública usada nos links e busca
+- `theme: readthedocs` — menu lateral e busca nativa
+- `extra_css: stylesheets/extra.css` — largura total, tabelas responsivas e imagens
+- `markdown_extensions: tables` e `toc.permalink` — tabelas e links de âncora
+- `nav` — ordem e hierarquia exibidas no menu
+
 ## Pré-requisitos
 
 Python 3 e MkDocs:
