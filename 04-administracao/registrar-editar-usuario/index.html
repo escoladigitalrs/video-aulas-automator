@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://escoladigitalrs.github.io/video-aulas-automator/04-administracao/registrar-editar-usuario/" />
+      <link rel="shortcut icon" href="../../img/favicon.ico" />
+    <title>04.1 · Registrar / Editar Usuário - Video Aulas Automator — Telas e Regras de Negócio</title>
+    <link rel="stylesheet" href="../../css/theme.css" />
+    <link rel="stylesheet" href="../../css/theme_extra.css" />
+        <link href="../../stylesheets/extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "04.1 \u00b7 Registrar / Editar Usu\u00e1rio";
+        var mkdocs_page_input_path = "04-administracao/registrar-editar-usuario.md";
+        var mkdocs_page_url = "/video-aulas-automator/04-administracao/registrar-editar-usuario/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../js/html5shiv.min.js"></script>
+    <![endif]--> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../.." class="icon icon-home"> Video Aulas Automator — Telas e Regras de Negócio
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../..">Início</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../00-visao-geral/">00 · Visão geral</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">01 · Autenticação</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../01-autenticacao/login/">01 · Login</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">02 · Fila de processamento</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../02-fila/fila-de-processamento/">02 · Fila de Processamento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../02-fila/status-da-fila/">02.1 · Status da Fila</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../02-fila/detalhes-do-video/">02.2 · Detalhes do Vídeo</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../02-fila/reprocessar-video/">02.3 · Reprocessar Vídeo</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">03 · Configuração</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../03-configuracao/configuracoes-globais/">03 · Configurações Globais</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../03-configuracao/editar-chave-configuracao/">03.1 · Editar Chave de Configuração</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">04 · Administração</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../gerenciar-usuarios/">04 · Gerenciar Usuários</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">04.1 · Registrar / Editar Usuário</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#objetivo">Objetivo</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#fluxo-da-tela">Fluxo da tela</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#print-anotado">Print anotado</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#pontos-importantes">Pontos importantes</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#rotas-e-api">Rotas e API</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#regras-de-negocio">Regras de negócio</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../configuracoes-usuario/">04.2 · Configurações do Usuário (Multiconta)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">05 · RBAC e Papéis</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../05-rbac/papeis-e-permissoes/">05 · Papéis e Permissões</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../05-rbac/novo-papel/">05.1 · Novo Papel</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../..">Video Aulas Automator — Telas e Regras de Negócio</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../.." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">04 · Administração</li>
+      <li class="breadcrumb-item active">04.1 · Registrar / Editar Usuário</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="041-registrar-editar-usuario">04.1 — Registrar / Editar Usuário<a class="headerlink" href="#041-registrar-editar-usuario" title="Permanent link">&para;</a></h1>
+<p><a href="../../">← Voltar ao índice</a> · <a href="../../00-visao-geral/">Visão geral</a></p>
+<p><strong>Categoria:</strong> Administração · Modal<br />
+<strong>Rota:</strong> <code>/admin/users (modal)</code><br />
+<strong>Perfis/permissões:</strong> <code>users.manage</code></p>
+<h2 id="objetivo">Objetivo<a class="headerlink" href="#objetivo" title="Permanent link">&para;</a></h2>
+<p>Padronizar a criação e a manutenção de contas pelo administrador, com validação de dados e senha, sem interromper a sessão de quem está cadastrando.</p>
+<h2 id="fluxo-da-tela">Fluxo da tela<a class="headerlink" href="#fluxo-da-tela" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Clica em novo usuário</li>
+<li>Preenche dados, senha e papel</li>
+<li>Sistema valida e grava</li>
+<li>Lista de usuários é atualizada</li>
+</ol>
+<h2 id="print-anotado">Print anotado<a class="headerlink" href="#print-anotado" title="Permanent link">&para;</a></h2>
+<p><img alt="Tela Registrar / Editar Usuário com pontos importantes numerados" src="../../assets/screens/users-create-modal.png" /></p>
+<h3 id="pontos-importantes">Pontos importantes<a class="headerlink" href="#pontos-importantes" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Campos do usuário</strong> — Nome, email, senha e confirmação; senha obrigatória no create (mín. 6) e opcional no edit.</li>
+<li><strong>Papel</strong> — Select com papéis cadastrados; papel padrão operador. Troca de papel usa POST /users/{id}/role.</li>
+<li><strong>Cadastrar / Salvar</strong> — Valida senhas coincidentes; POST /api/users não troca a sessão do admin.</li>
+<li><strong>Fechar</strong> — × ou clique fora fecham o modal; ESC encerra.</li>
+</ol>
+<h2 id="rotas-e-api">Rotas e API<a class="headerlink" href="#rotas-e-api" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Endpoint</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/users</code></td>
+<td>cria usuário com nome, email, senha e papel</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/users/{id}</code></td>
+<td>atualiza dados; envia senha somente se preenchida</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/users/{id}/role</code></td>
+<td>aplica novo papel quando alterado</td>
+</tr>
+</tbody>
+</table>
+<h2 id="regras-de-negocio">Regras de negócio<a class="headerlink" href="#regras-de-negocio" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Senha obrigatória no cadastro e mínimo de 6 caracteres.</li>
+<li>Confirmação precisa coincidir com a senha.</li>
+<li>Email único no banco; erros do servidor aparecem no banner do modal.</li>
+</ul>
+<hr />
+<p><a href="../gerenciar-usuarios/">← 04 Gerenciar Usuários</a> · <a href="../configuracoes-usuario/">04.2 Configurações do Usuário (Multiconta) →</a></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../gerenciar-usuarios/" class="btn btn-neutral float-left" title="04 · Gerenciar Usuários"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../configuracoes-usuario/" class="btn btn-neutral float-right" title="04.2 · Configurações do Usuário (Multiconta)">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../gerenciar-usuarios/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../configuracoes-usuario/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../..";</script>
+    <script src="../../js/theme_extra.js"></script>
+    <script src="../../js/theme.js"></script>
+      <script src="../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
